@@ -11,3 +11,21 @@
 ![Set as default package](https://i.imgur.com/nqxFUTU.png)
 
 Now every time someone registers as a Company type account, they will automatically be assigned the default package for Company type accounts. This whole procedure also applies to User-type accounts.
+
+
+***
+
+
+## Assign package manually to an User
+
+1. Go to Users section.
+
+2. Hover over the users table, click on Assign package.
+
+![Assing package](https://i.imgur.com/CcJCZ4D.png)
+
+3. Select a package and click on Assign
+
+![Select package](https://i.imgur.com/31XISeL.png)
+
+When a package is assigned or reassigned, the used item counter returns to zero: [Used 0 / 100 Total].
