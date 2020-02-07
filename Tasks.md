@@ -1,5 +1,3 @@
-# Tasks
-
 ## Set default package for accounts Company type
 
 1. Go to 'Manage packages', click on 'Show filters'.
