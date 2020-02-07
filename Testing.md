@@ -51,4 +51,4 @@ Response: Allow publish (not redirect), the payment plugin will charge.
 
 ***
 
-The functions payment_method_enabled() and pay_per_post() can be found in `packages/helpers/hPayment.php`
+The functions [payment_method_enabled()](https://github.com/codexilab/osclass-packages/blob/a2157b64d90b0af01f25ba1c2e52844aa8a79571/packages/helpers/hPayment.php#L28) and [pay_per_post()](https://github.com/codexilab/osclass-packages/blob/a2157b64d90b0af01f25ba1c2e52844aa8a79571/packages/helpers/hPayment.php#L41) can be found in: [packages/helpers/hPayment.php](https://github.com/codexilab/osclass-packages/blob/master/packages/helpers/hPayment.php)
