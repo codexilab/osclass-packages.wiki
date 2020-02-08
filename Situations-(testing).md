@@ -10,7 +10,7 @@ Response: Do not allow to reach the form of publish of item (redirect).
 * [1.1] payment_method_enabled() throws false.
 * [1.2] There are assigned package, but: 
 
-  * Is sold out OR timed out.
+  * Defeated: Is sold out OR expired.
 
 Response: Do not allow to reach the form of publish of item (redirect).
 
@@ -28,7 +28,7 @@ Response: Do not allow to reach the form of publish of item (redirect).
 * pay_per_post() throws false.
 * [2.2] There are assigned package, but:
 
-  * Is sold out OR timed out.
+  * Defeated: Is sold out OR expired.
 
 Response: Do not allow to reach the form of publish of item (redirect).
 
@@ -46,7 +46,7 @@ Response: Allow publish (not redirect), the payment plugin will charge.
 * pay_per_post() throws true.
 * There are assigned package, but:
 
-  * Is sold out OR timed out.
+  * Defeated: Is sold out OR expired.
 
 Response: Allow publish (not redirect), the payment plugin will charge.
 
