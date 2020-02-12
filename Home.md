@@ -38,7 +38,7 @@ Sells promotional packages for its users, can be associated with an official Osc
 
 	after_packages_profile_info
 
-To allocate packages massively from 'Mange users', uncomment the line 79 of index.php file of plugin.
+To assing packages massively from 'Mange users', uncomment the line 138 of main index.php file.
 And the following code paste it in oc-admin/themes/modern/users/index.php since line 279:
 
 	<?php osc_run_hook('extension_user_bulk'); ?>
