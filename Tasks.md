@@ -33,7 +33,7 @@ When a package is assigned or reassigned, the used item counter returns to zero:
 
 ***
 
-## Assign packages massively
+## To assign packages massively
 
 To assing packages massively from 'Mange users', uncomment the line 138 of main index.php file.
 And the following code paste it in oc-admin/themes/modern/users/index.php since line 279:
