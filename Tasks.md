@@ -16,7 +16,7 @@ Now every time someone registers as a Company type account, they will automatica
 ***
 
 
-## Assign package manually to a User
+## To assign package manually to a User
 
 1. Go to Users section.
 
